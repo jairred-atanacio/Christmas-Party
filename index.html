@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Class Christmas Party 2025</title>
   <style>
+    html {
+      scroll-behavior: smooth;
+    }
     body {
       margin: 0;
       font-family: "Poppins", sans-serif;
@@ -16,20 +19,27 @@
       background-color: red;
       color: white;
       text-align: center;
-      padding: 20px 0;
+      padding: 30px 0;
     }
 
     nav {
       background-color: #e53935;
       text-align: center;
-      padding: 10px;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
 
     nav a {
       color: white;
-      margin: 0 15px;
+      margin: 0 20px;
       text-decoration: none;
       font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
     }
 
     main {
@@ -40,12 +50,13 @@
     }
 
     section {
-      max-width: 600px;
+      max-width: 800px;
       background: #fff;
-      padding: 20px;
+      padding: 25px;
       border-radius: 10px;
       box-shadow: 0 4px 8px rgba(0,0,0,0.1);
       text-align: center;
+      margin: 30px 0;
     }
 
     section img {
@@ -54,53 +65,64 @@
       margin-bottom: 15px;
     }
 
-    footer {
-      background-color: #c62828;
-      color: white;
-      text-align: center;
-      padding: 15px 0;
-      margin-top: 30px;
-    }
-
     h1, h2 {
       color: greenyellow;
     }
 
-    p {
-      font-size: 1.1em;
+    footer {
+      background-color: #c62828;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
     }
   </style>
 </head>
 <body>
 
-  <header>
+  <header id="home">
     <h1>Merry & Bright: Class Christmas Party 2025</h1>
     <p>Hosted by 11-Numbers</p>
   </header>
 
   <nav>
-    <a href="#">Home</a>
-    <a href="#">Activities</a>
-    <a href="#">Gifts</a>
-    <a href="#">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#activities">Activities</a>
+    <a href="#gifts">Gifts</a>
+    <a href="#contact">Contact</a>
   </nav>
 
   <main>
-    <section>
+    <section id="home-section">
       <article>
         <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/a37f209b-5f7f-48f7-ab37-b64fdc5e4334.png" alt="Christmas Party Poster">
-        <h2>Come Celebrate with Us!</h2>
+        <h2>Welcome to Our Celebration!</h2>
         <p>Date: December 20, 2025 (Saturday)</p>
         <p>Time: 5:00 PM - 10:00 PM</p>
         <p>Venue: Room 403, Ramos Building, UCC</p>
         <p>Theme: Red, Green, and Gold Glam!</p>
-        <p>Activities include games, gift exchange, performances, and dinner.</p>
       </article>
+    </section>
+
+    <section id="activities">
+      <h2>Exciting Activities</h2>
+      <p>Join us for fun games, Christmas raffles, gift exchange, and live performances.</p>
+      <p>Dress to impress and get ready for a night full of laughter and surprises!</p>
+    </section>
+
+    <section id="gifts">
+      <h2>Gift Exchange Reminder</h2>
+      <p>Bring a wrapped gift worth at least ₱200. Let’s spread love and holiday spirit!</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:numbers2025-2026@gmail.com">numbers2025-2026@gmail.com</a></p>
+      <p>Follow us on Facebook: 11-Numbers Official Page</p>
     </section>
   </main>
 
   <footer>
-    <p>Contact: numbers2025-2026@gmail.com | Follow us 11-Numbers Facebook Page</p>
+    <p>© 2025 11-Numbers | United City College</p>
     <p>See you there and spread the holiday cheer!</p>
   </footer>
 
